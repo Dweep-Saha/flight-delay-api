@@ -1,0 +1,33 @@
+{
+  "selected_model": "random_forest",
+  "validation_month": 9,
+  "test_months": [
+    10,
+    11,
+    12
+  ],
+  "threshold": 0.5,
+  "train_rows": 4299046,
+  "validation_rows": 462153,
+  "test_rows": 1414962,
+  "validation_results": {
+    "logistic_regression": {
+      "roc_auc": 0.622254949531981,
+      "precision": 0.18093543604259335,
+      "recall": 0.5587486055843226,
+      "f1": 0.27335299100742866
+    },
+    "random_forest": {
+      "roc_auc": 0.6259677615910118,
+      "precision": 0.1768622339749773,
+      "recall": 0.6258304057541499,
+      "f1": 0.2757861681365284
+    }
+  },
+  "test_results": {
+    "roc_auc": 0.6067311823139537,
+    "precision": 0.2683626948837733,
+    "recall": 0.10482714952818989,
+    "f1": 0.15076346136212004
+  }
+}
