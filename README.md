@@ -45,6 +45,28 @@ Observed patterns in this dataset include:
 - The observed delay rate was highest for evening departures, peaking at 20:00 (**26.32%**).
 - These are descriptive patterns, not evidence that the category itself causes delays. Some groups also differ in flight volume and route mix.
 
+### EDA Charts
+
+**Arrival delay rate by month**
+
+![Arrival delay rate by month](assets/month_delay.png)
+
+**Arrival delay rate by day of week**
+
+![Arrival delay rate by day of week](assets/weekday_delay.png)
+
+**Arrival delay rate by scheduled departure hour**
+
+![Arrival delay rate by scheduled departure hour](assets/hourly_delay.png)
+
+**Arrival delay rate by airline**
+
+![Arrival delay rate by airline](assets/airline_delay.png)
+
+**Arrival delay rate at the ten busiest origin airports**
+
+![Arrival delay rate at the ten busiest origin airports](assets/origin_airport_delay.png)
+
 ## Training and Evaluation
 
 Data was split chronologically by month:
@@ -154,6 +176,7 @@ Then open [http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs).
 ## Repository Contents
 
 - `app/` — FastAPI application
+- `assets/` — EDA charts displayed above
 - `models/` — serialized model and evaluation metrics
 - `notebooks/` — exploratory data analysis
 - `tests/` — API tests
